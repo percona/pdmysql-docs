@@ -37,7 +37,7 @@ Tip
 To enable the minor version repository, use the following command:
 
 ```text
-sudo percona-release enable pdps-8.4.11-12
+sudo percona-release enable pdps-8.4.13
 ```
 
 ### Install Percona Distribution for MySQL packages
@@ -111,7 +111,7 @@ Tip
 To enable the minor version repository, use the following command:
 
 ```shell
-sudo percona-release enable pdps-8.4.11-12
+sudo percona-release enable pdps-8.4.13
 ```
 
 ### Install Percona Distribution for MySQL packages

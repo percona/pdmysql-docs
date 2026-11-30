@@ -4,6 +4,7 @@
 
 ## Percona Distribution for MySQL using Percona Server for MySQL
 
+- [Percona Distribution for MySQL using Percona Server for MySQL 8.4.13 (2026-11-30)](https://docs.percona.com/percona-distribution-for-mysql/8.4/release-notes-ps-8.4.13.md)
 - [Percona Distribution for MySQL using Percona Server for MySQL 8.4.11-12 (2026-11-12)](https://docs.percona.com/percona-distribution-for-mysql/8.4/release-notes-ps-8.4.11-12.md)
 - [Percona Distribution for MySQL using Percona Server for MySQL 8.4.11 (2026-08-20)](https://docs.percona.com/percona-distribution-for-mysql/8.4/release-notes-ps-8.4.11.md)
 - [Percona Distribution for MySQL using Percona Server for MySQL 8.4.10 (2026-06-30)](https://docs.percona.com/percona-distribution-for-mysql/8.4/release-notes-ps-8.4.10.md)
