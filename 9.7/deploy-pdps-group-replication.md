@@ -64,7 +64,7 @@ We will use the following elements:
    ```sql
    \s
    --------------
-   /opt/mysql_templates/PS-8P/bin/mysql  Ver 9.7.2-3 for Linux on x86_64 (Percona Server (GPL), Release 11, Revision 159f0eb)
+   /opt/mysql_templates/PS-8P/bin/mysql  Ver 9.7.4-4 for Linux on x86_64 (Percona Server (GPL), Release 11, Revision 159f0eb)
    ```
 
 ### Step 1 Create an administration user
@@ -230,7 +230,7 @@ We will use the following elements:
       MEMBER_PORT: 3306
      MEMBER_STATE: ONLINE
       MEMBER_ROLE: PRIMARY
-   MEMBER_VERSION: 9.7.2-3
+   MEMBER_VERSION: 9.7.4
    ```
 
 1. Once the Primary node is running, connect to the secondary node (Gr2 node) and enable Group Replication:
@@ -251,7 +251,7 @@ We will use the following elements:
       MEMBER_PORT: 3306
      MEMBER_STATE: ONLINE
       MEMBER_ROLE: SECONDARY
-   MEMBER_VERSION: 9.7.2-3
+   MEMBER_VERSION: 9.7.4
    *************************** 2. row ***************************
      CHANNEL_NAME: group_replication_applier
         MEMBER_ID: 90a353b8-e6dc-11ea-98fa-08002734ed50
@@ -259,7 +259,7 @@ We will use the following elements:
       MEMBER_PORT: 3306
      MEMBER_STATE: ONLINE
       MEMBER_ROLE: PRIMARY
-   MEMBER_VERSION: 9.7.2-3
+   MEMBER_VERSION: 9.7.4
    ```
 
 1. Test the replication:
@@ -323,7 +323,7 @@ We will use the following elements:
    update global_variables set variable_value='clusterpass' where variable_name='admin-cluster_password';
    update global_variables set Variable_Value=0  where Variable_name='mysql-hostgroup_manager_verbose';
    update global_variables set Variable_Value='true'  where Variable_name='mysql-query_digests_normalize_digest_text';
-   update global_variables set Variable_Value='9.7.2-3'  where Variable_name='mysql-server_version';
+   update global_variables set Variable_Value='9.7.4'  where Variable_name='mysql-server_version';
    update global_variables set Variable_Value='utf8'  where Variable_name='mysql-default_charset';
    update global_variables set Variable_Value=300  where Variable_name='mysql-tcp_keepalive_time';
    update global_variables set Variable_Value='true'  where Variable_name='mysql-use_tcp_keepalive';
