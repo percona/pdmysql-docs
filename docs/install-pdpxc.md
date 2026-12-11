@@ -32,7 +32,7 @@ To install Percona software, you need to configure the required repository. To s
 
     !!! tip
 
-        To enable either the `pdpxc-9.7.1` or `pdpxc-9.7.2` version repository, use the following command. The example enables the `{{minorpkgpxc}}` repository:
+        To enable the `pdpxc-9.7.1`, `pdpxc-9.7.2`, or `pdpxc-9.7.4` version repository, use the following command. The example enables the `{{minorpkgpxc}}` repository:
 
         ```shell
         sudo percona-release setup {{minorpkgpxc}}
@@ -84,7 +84,7 @@ To install Percona software, you need to configure the required repository. To s
 
     !!! tip
 
-        To enable either the `pdpxc-9.7.1` or `pdpxc-9.7.2` version repository, use the following command. The example enables the `{{minorpkgpxc}}` repository:
+        To enable the `pdpxc-9.7.1`, `pdpxc-9.7.2`, or `pdpxc-9.7.4` version repository, use the following command. The example enables the `{{minorpkgpxc}}` repository:
 
         ```shell
         sudo percona-release setup {{minorpkgpxc}}
