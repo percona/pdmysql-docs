@@ -9,7 +9,7 @@ minorpkg: 'pdps-9.7.4'
 majorpkgpxc: 'pdpxc-97-lts'
 
 
-minorpkgpxc: 'pdpxc-9.7.2'
+minorpkgpxc: 'pdpxc-9.7.4'
 
 release_date: '2026-12-07'
 title_date: '2026-12-07'
