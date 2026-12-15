@@ -34,10 +34,10 @@ sudo percona-release setup pdpxc-84-lts
 
 Tip
 
-To enable either the `pdpxc-8.4.0` or `pdpxc-8.4.2` version repository, use the following command. The example enables the `pdpxc-8.4.11-12` repository:
+To enable a specific `pdpxc-8.4.x` version repository, use the following command. The example enables the `pdpxc-8.4.13` repository:
 
 ```shell
-sudo percona-release setup pdpxc-8.4.11-12
+sudo percona-release setup pdpxc-8.4.13
 ```
 
 ### Install Percona Distribution for MySQL packages
@@ -84,10 +84,10 @@ sudo percona-release setup pdpxc-84-lts
 
 Tip
 
-To enable either the `pdpxc-8.4.0` or `pdpxc-8.4.2` version repository, use the following command. The example enables the `pdpxc-8.4.11-12` repository:
+To enable a specific `pdpxc-8.4.x` version repository, use the following command. The example enables the `pdpxc-8.4.13` repository:
 
 ```shell
-sudo percona-release setup pdpxc-8.4.11-12
+sudo percona-release setup pdpxc-8.4.13
 ```
 
 ### Install Percona Distribution for MySQL packages
