@@ -11,6 +11,7 @@
 
 ## Percona Distribution for MySQL using Percona XtraDB Cluster
 
+- [Percona Distribution for MySQL 9.7.4 using Percona XtraDB Cluster (2026-12-17)](https://docs.percona.com/percona-distribution-for-mysql/9.7/release-notes-pxc-9.7.4.md)
 - [Percona Distribution for MySQL 9.7.2-3 using Percona XtraDB Cluster (2026-11-12)](https://docs.percona.com/percona-distribution-for-mysql/9.7/release-notes-pxc-9.7.2-3.md)
 - [Percona Distribution for MySQL 9.7.2 using Percona XtraDB Cluster (2026-11-02)](https://docs.percona.com/percona-distribution-for-mysql/9.7/release-notes-pxc-9.7.2.md)
 - [Percona Distribution for MySQL 9.7.1 using Percona XtraDB Cluster (2026-09-10)](https://docs.percona.com/percona-distribution-for-mysql/9.7/release-notes-pxc-9.7.1.md)

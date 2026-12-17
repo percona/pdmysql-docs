@@ -34,10 +34,10 @@ sudo percona-release setup pdpxc-97-lts
 
 Tip
 
-To enable either the `pdpxc-9.7.1` or `pdpxc-9.7.2` version repository, use the following command. The example enables the `pdpxc-9.7.2` repository:
+To enable the `pdpxc-9.7.1`, `pdpxc-9.7.2`, or `pdpxc-9.7.4` version repository, use the following command. The example enables the `pdpxc-9.7.4` repository:
 
 ```shell
-sudo percona-release setup pdpxc-9.7.2
+sudo percona-release setup pdpxc-9.7.4
 ```
 
 ### Install Percona Distribution for MySQL packages
@@ -84,10 +84,10 @@ sudo percona-release setup pdpxc-97-lts
 
 Tip
 
-To enable either the `pdpxc-9.7.1` or `pdpxc-9.7.2` version repository, use the following command. The example enables the `pdpxc-9.7.2` repository:
+To enable the `pdpxc-9.7.1`, `pdpxc-9.7.2`, or `pdpxc-9.7.4` version repository, use the following command. The example enables the `pdpxc-9.7.4` repository:
 
 ```shell
-sudo percona-release setup pdpxc-9.7.2
+sudo percona-release setup pdpxc-9.7.4
 ```
 
 ### Install Percona Distribution for MySQL packages

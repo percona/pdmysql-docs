@@ -758,6 +758,8 @@
       
         
       
+        
+      
     
     
     
@@ -797,6 +799,34 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="release-notes-pxc-9.7.4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Percona Distribution for MySQL 9.7.4 using Percona XtraDB Cluster (2026-12-17)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -2427,7 +2457,7 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 
 <h1>Percona Distribution for MySQL 9.7, a tested bundle of Percona Server for MySQL or XtraDB Cluster with HAProxy, ProxySQL, XtraBackup and other tools, with installation, upgrade and operations guides</h1>
  
-<h2>9.7.4 (December 7, 2026)</h2>
+<h2>9.7.4 (December 17, 2026)</h2>
 <!--<h3>Percona Technical Documentation Team</h3>--></section><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">Home</a></li><li><a href="#get-help">Get help from Percona</a></li><li><a href="#ps-or-pdps">Choose Between Percona Server for MySQL and Percona Distribution for MySQL</a></li><li><a href="#section-4">Release notes</a><ul><li><a href="#release-notes">Release notes index</a></li><li><a href="#section-4-2">Percona Distribution for MySQL using Percona Server for MySQL</a></li><li><a href="#section-4-3">Percona Distribution for MySQL using Percona XtraDB Cluster</a></li></ul></li><li><a href="#section-5">Discover Percona Distribution for MySQL</a><ul><li><a href="#components">Components</a></li><li><a href="#deployment-variants">Deployment variants</a></li></ul></li><li><a href="#section-6">Install and update</a><ul><li><a href="#installing">Install Percona Distribution for MySQL</a></li><li><a href="#install-pdps">Install Percona Server-based variant</a></li><li><a href="#install-pdpxc">Install Percona XtraDB Cluster-based variant</a></li><li><a href="#minor-upgrade">Upgrade Percona Distribution for MySQL</a></li><li><a href="#downgrade">Downgrade Percona Distribution for MySQL</a></li></ul></li><li><a href="#section-7">Solutions - high availability</a><ul><li><a href="#pdps-group-replication">Technical overview</a></li><li><a href="#architecture-components">Architecture and components</a></li><li><a href="#monitoring">Measurement and monitoring</a></li><li><a href="#deploy-pdps-group-replication">Deployment</a></li></ul></li><li><a href="#section-8">Replication manager for Percona XtraDB Cluster</a><ul><li><a href="#replication-manager-for-pxc">Replication manager for Percona XtraDB Cluster</a></li><li><a href="#replication-manager-troubleshooting">Replication manager troubleshooting</a></li><li><a href="#single-replica-manager">Single replica manager for Percona XtraDB Cluster</a></li></ul></li><li><a href="#section-9">Uninstall</a><ul><li><a href="#uninstalling">Uninstalling Percona Distribution for MySQL</a></li><li><a href="#download-instructions">Percona Software Download instructions</a></li></ul></li><li><a href="#copyright">Copyright and licensing</a></li><li><a href="#trademark-policy">Trademark policy</a></li><li><a href="#glossary">Glossary</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><h1 id="index-percona-distribution-for-mysql-97-documentation">Percona Distribution for MySQL 9.7 Documentation<a class="headerlink" href="#index-percona-distribution-for-mysql-97-documentation" title="Permanent link">&para;</a></h1>
 <p>Percona Distribution for MySQL is a single solution with the best and most critical enterprise components from the MySQL open source community, designed and tested to work together. With <a href="https://www.percona.com/mysql/software/percona-server">Percona Server for MySQL <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"/></svg></span></a> or <a href="https://www.percona.com/mysql/software/percona-xtradb-cluster">Percona XtraDB Cluster <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"/></svg></span></a> as the base server, the distribution brings you the enterprise-grade <a href="#index-features">features</a> for free. The set of carefully selected <a href="#components">components</a> helps you operate your MySQL database to meet your application and business needs.</p>
 <h2 id="index-features">Features<a class="headerlink" href="#index-features" title="Permanent link">&para;</a></h2>
@@ -2601,6 +2631,9 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 </ul>
 <h2 aria-level="3" id="release-notes-percona-distribution-for-mysql-using-percona-xtradb-cluster">Percona Distribution for MySQL using Percona XtraDB Cluster<a class="headerlink" href="#release-notes-percona-distribution-for-mysql-using-percona-xtradb-cluster" title="Permanent link">&para;</a></h2>
 <ul>
+<li>
+<p><a href="#release-notes-pxc-9.7.4">Percona Distribution for MySQL 9.7.4 using Percona XtraDB Cluster (2026-12-17)</a></p>
+</li>
 <li>
 <p><a href="#release-notes-pxc-9.7.2-3">Percona Distribution for MySQL 9.7.2-3 using Percona XtraDB Cluster (2026-11-12)</a></p>
 </li>
@@ -2999,7 +3032,122 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 <td>Lightweight middleware that provides transparent routing between your application and back-end MySQL servers</td>
 </tr>
 </tbody>
-</table></section></section><section class='print-page md-section' id='section-4-3' heading-number='4.3'><h1 aria-level="2">Percona Distribution for MySQL using Percona XtraDB Cluster<a class='headerlink' href='#section-4-3' title='Permanent link'></a></h1><section class="print-page" id="release-notes-pxc-9.7.2-3" heading-number="4.3.1"><h1 aria-level="3" id="release-notes-pxc-9.7.2-3-percona-distribution-for-mysql-972-3-using-percona-xtradb-cluster-2026-11-12">Percona Distribution for MySQL 9.7.2-3 using Percona XtraDB Cluster (2026-11-12)<a class="headerlink" href="#release-notes-pxc-9.7.2-3-percona-distribution-for-mysql-972-3-using-percona-xtradb-cluster-2026-11-12" title="Permanent link">&para;</a></h1>
+</table></section></section><section class='print-page md-section' id='section-4-3' heading-number='4.3'><h1 aria-level="2">Percona Distribution for MySQL using Percona XtraDB Cluster<a class='headerlink' href='#section-4-3' title='Permanent link'></a></h1><section class="print-page" id="release-notes-pxc-9.7.4" heading-number="4.3.1"><h1 aria-level="3" id="release-notes-pxc-9.7.4-percona-distribution-for-mysql-974-using-percona-xtradb-cluster-2026-12-17">Percona Distribution for MySQL 9.7.4 using Percona XtraDB Cluster (2026-12-17)<a class="headerlink" href="#release-notes-pxc-9.7.4-percona-distribution-for-mysql-974-using-percona-xtradb-cluster-2026-12-17" title="Permanent link">&para;</a></h1>
+<p>Percona Distribution for MySQL is more than just a version of MySQL; it is a comprehensive solution that combines Percona Server for MySQL with additional tools to create a cohesive environment. This distribution is reliable, scalable, and secure, ensuring that all components have been tested to work seamlessly together. You can choose from two download options: one that uses Percona Server for MySQL and another that utilizes Percona XtraDB Cluster. Refer to <a href="#installing">Install Percona Distribution for MySQL</a>.</p>
+<p>This release is based on <a href="https://docs.percona.com/percona-xtradb-cluster/9.7/release-notes/9.7.4-4.html">Percona XtraDB Cluster 9.7.4-4</a>. Percona XtraDB Cluster 9.7.4-4 is based on <a href="https://docs.percona.com/percona-server/9.7/release-notes/9.7.4-4.html">Percona Server for MySQL 9.7.4-4</a> that includes all the features and bug fixes available in the MySQL 9.7.4 Community edition and applicable security fixes from MySQL 9.7.4.1 Critical Security Patch Update (CSPU) notice in addition to enterprise-grade features developed by Percona.</p>
+<h2 aria-level="4" id="release-notes-pxc-9.7.4-release-highlights">Release highlights<a class="headerlink" href="#release-notes-pxc-9.7.4-release-highlights" title="Permanent link">&para;</a></h2>
+<h3 aria-level="5" id="release-notes-pxc-9.7.4-percona-xtradb-cluster-974-4">Percona XtraDB Cluster 9.7.4-4<a class="headerlink" href="#release-notes-pxc-9.7.4-percona-xtradb-cluster-974-4" title="Permanent link">&para;</a></h3>
+<p>Percona XtraDB Cluster 9.7.4-4 includes the following changes:</p>
+<ul>
+<li>
+<p>Sets <code>TimeoutStartSec</code> to 300 seconds in the <code>mysql@.service</code> systemd unit. Previously, the unit did not set <code>TimeoutStartSec</code>, so systemd applied its default of 90 seconds, and bootstrap could fail with a timeout when the gcache was large.</p>
+</li>
+<li>
+<p>Reverts the behavior of <code>pxc_strict_mode</code> set to <code>ENFORCING</code> or <code>MASTER</code> to the behavior before Percona XtraDB Cluster 9.7.2-2. Percona XtraDB Cluster no longer changes <code>sql_require_primary_key</code> in these modes. You can again create or alter a table without a primary key, but the server still denies DML statements that write to that table.</p>
+</li>
+<li>
+<p>Fixes several State Snapshot Transfer (SST) issues with the <code>clone</code> method, node failures when a session that holds a backup lock runs write statements, invisible primary keys that nodes added even after you set <code>sql_generate_invisible_primary_key</code> to <code>OFF</code>, and a misleading <code>unexpected trx release state</code> Galera error after the replay of an <code>INSERT ... ON DUPLICATE KEY UPDATE</code> statement that did not change any row.</p>
+</li>
+<li>
+<p>Changes the <code>ER_PXC_GR_INIT</code> error code from 7034 to 7600, so the Percona Server for MySQL error codes from 7034 onward match the codes in Percona Server for MySQL.</p>
+</li>
+</ul>
+<p>Find the complete list of changes in the <a href="https://docs.percona.com/percona-xtradb-cluster/9.7/release-notes/9.7.4-4.html">Percona XtraDB Cluster 9.7.4-4 release notes</a>.</p>
+<h3 aria-level="5" id="release-notes-pxc-9.7.4-percona-server-for-mysql-974-4">Percona Server for MySQL 9.7.4-4<a class="headerlink" href="#release-notes-pxc-9.7.4-percona-server-for-mysql-974-4" title="Permanent link">&para;</a></h3>
+<p>Percona Server for MySQL 9.7.4-4 introduces the following new features and improvements:</p>
+<ul>
+<li>
+<p>Adds vector indexes as a <a href="https://docs.percona.com/percona-server/9.7/glossary.html#tech-preview">tech preview</a> feature. A vector index speeds up similarity search on a <code>VECTOR</code> column, so queries such as <code>ORDER BY DISTANCE(...) LIMIT 10</code> stay fast on large tables. Percona Server for MySQL implements vector indexes in InnoDB with the Hierarchical Navigable Small World (HNSW) algorithm. The new <code>Innodb_hnsw_memory_used</code> status variable shows the memory that all vector index graphs use. Find more information in <a href="https://docs.percona.com/percona-server/9.7/vector-index.html">Vector indexes</a>.</p>
+</li>
+<li>
+<p>Adds the <a href="https://docs.percona.com/percona-server/9.7/use-percona-keyring-encrypted-file.html">Keyring Encrypted File component</a>.</p>
+</li>
+<li>
+<p>Adds improved MyRocks statistics that the query optimizer can use to choose better query plans.</p>
+</li>
+<li>
+<p>Adds support for proxied users with long group names or IDs in the OpenID Connect (OIDC) authentication plugin. The OIDC plugin also includes an installation script, so you do not need to install and configure the plugin manually.</p>
+</li>
+<li>
+<p>Adds support for regular expressions in Audit Log Filter component filters. The Audit Log Filter component also converts query text to UTF-8 instead of writing the text in the client character set, so JSON logs and <code>audit_log_read()</code> output no longer contain invalid UTF-8.</p>
+</li>
+<li>
+<p>Adds the <code>dropping table</code> and <code>after drop</code> thread states, so <code>DROP TABLE</code> operations no longer appear as <code>checking permissions</code>.</p>
+</li>
+<li>
+<p>Returns the snapshot GTID set in the OK packet of <code>START TRANSACTION WITH CONSISTENT SNAPSHOT</code> when you set <code>session_track_gtids</code> to <code>ALL_GTIDS</code>, so clients get the snapshot GTID set without an extra query.</p>
+</li>
+<li>
+<p>Improves performance under heavy concurrent workloads by reducing contention on internal block mutexes and by improving how InnoDB tracks read-write lock holders.</p>
+</li>
+</ul>
+<h3 aria-level="5" id="release-notes-pxc-9.7.4-mysql-974">MySQL 9.7.4<a class="headerlink" href="#release-notes-pxc-9.7.4-mysql-974" title="Permanent link">&para;</a></h3>
+<p>Improvements and bug fixes introduced by Oracle for MySQL 9.7.4 and included in Percona Server for MySQL are the following:</p>
+<ul>
+<li>
+<p>Resolved an issue where point lookups returned outdated data after a modified table&rsquo;s tablespace was discarded and replaced with an older imported image. Outdated AHI entries are now safely bypassed as cache misses, forcing the system to perform a standard B-tree traversal.</p>
+</li>
+<li>
+<p>Prevented an assertion error that could occur during page eviction if an <code>ALTER TABLE ... IMPORT TABLESPACE</code> command failed. The cleanup process now correctly preserves the index space identifier so that leftover AHI entries can be properly purged.</p>
+</li>
+<li>
+<p>Addressed a severe vulnerability where InnoDB would ignore size discrepancies during page reorganization without logging the necessary redo data, risking database corruption or recovery failures after a crash. These mismatches are now appropriately classified as fatal errors to prevent inconsistent states from persisting.</p>
+</li>
+<li>
+<p>Patched a bug that previously caused problems when attempting to rename columns bound by self-referencing foreign key constraints.</p>
+</li>
+</ul>
+<p>Find the complete list of changes in the MySQL release notes:</p>
+<ul>
+<li>
+<p><a href="https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4.html">MySQL 9.7.4 release notes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"/></svg></span></a>.</p>
+</li>
+<li>
+<p><a href="https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-4-1.html">MySQL 9.7.4.1 release notes <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2m6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.75.75 0 0 1-1.042-.018.75.75 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1"/></svg></span></a>: Critical Security Patch Update (CSPU)</p>
+</li>
+</ul>
+<h2 aria-level="4" id="release-notes-pxc-9.7.4-known-issues">Known issues<a class="headerlink" href="#release-notes-pxc-9.7.4-known-issues" title="Permanent link">&para;</a></h2>
+<ul>
+<li>In 9.7.x environments, the ProxySQL binlog reader can fail to initialize because it uses legacy commands, such as SHOW MASTER STATUS. Some internal counters also use outdated terminology. To address most terminology issues, enable the <a href="https://dev.mysql.com/doc/refman/9.7/en/replication-options-replica.html#sysvar_terminology_use_previous">terminology_use_previous</a> system variable on the database server. This workaround addresses only terminology compatibility and may not fix all failures.</li>
+</ul>
+<h2 aria-level="4" id="release-notes-pxc-9.7.4-supplied-components">Supplied components<a class="headerlink" href="#release-notes-pxc-9.7.4-supplied-components" title="Permanent link">&para;</a></h2>
+<p>Review each component’s release notes for What’s new, improvements, or bug fixes. The following is a list of the components supplied with the Percona XtraDB Cluster-based variation of the Percona Distribution for MySQL:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Version</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Percona XtraBackup</td>
+<td><a href="https://docs.percona.com/percona-xtrabackup/9.7/release-notes/9.7.2-3.html">9.7.2-3</a></td>
+<td>An open-source hot backup utility for MySQL-based servers that doesn’t lock your database during the backup.</td>
+</tr>
+<tr>
+<td>HAProxy</td>
+<td><a href="https://git.haproxy.org/?p=haproxy-3.4.git;a=commit;h=refs/tags/v3.4.9">3.4.9</a></td>
+<td>A high-availability and load-balancing solution for Percona XtraDB Cluster. This is a default proxy.</td>
+</tr>
+<tr>
+<td>ProxySQL</td>
+<td><a href="https://docs.percona.com/proxysql/3.0.9.html">3.0.9</a></td>
+<td>A high performance, high-availability, protocol-aware proxy for MySQL.</td>
+</tr>
+<tr>
+<td>Percona Toolkit</td>
+<td><a href="https://docs.percona.com/percona-toolkit/release_notes.html#v3-7-2-released-2026-10-22">3.7.2</a></td>
+<td>The set of scripts to simplify and optimize database operation.</td>
+</tr>
+<tr>
+<td>replication_manager.sh</td>
+<td><a href="https://docs.percona.com/percona-distribution-for-mysql/9.7/replication-manager-for-pxc.html">1.0</a></td>
+<td>A tool to manage multi-source replication between multiple Percona XtraDB Cluster clusters.</td>
+</tr>
+</tbody>
+</table></section><section class="print-page" id="release-notes-pxc-9.7.2-3" heading-number="4.3.2"><h1 aria-level="3" id="release-notes-pxc-9.7.2-3-percona-distribution-for-mysql-972-3-using-percona-xtradb-cluster-2026-11-12">Percona Distribution for MySQL 9.7.2-3 using Percona XtraDB Cluster (2026-11-12)<a class="headerlink" href="#release-notes-pxc-9.7.2-3-percona-distribution-for-mysql-972-3-using-percona-xtradb-cluster-2026-11-12" title="Permanent link">&para;</a></h1>
 <p>Percona Distribution for MySQL is more than just a version of MySQL; it is a comprehensive solution that combines Percona Server for MySQL with additional tools to create a cohesive environment. This distribution is reliable, scalable, and secure, ensuring that all components have been tested to work seamlessly together. You can choose from two download options: one that uses Percona Server for MySQL and another that utilizes Percona XtraDB Cluster. Refer to <a href="#installing">Install Percona Distribution for MySQL</a>.</p>
 <p>This release is based on <a href="https://docs.percona.com/percona-xtradb-cluster/9.7/release-notes/9.7.2-3.html">Percona XtraDB Cluster 9.7.2-3</a>.</p>
 <div class="admonition note">
@@ -3048,7 +3196,7 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 <td>A tool to manage multi-source replication between multiple Percona XtraDB Cluster clusters.</td>
 </tr>
 </tbody>
-</table></section><section class="print-page" id="release-notes-pxc-9.7.2" heading-number="4.3.2"><h1 aria-level="3" id="release-notes-pxc-9.7.2-percona-distribution-for-mysql-972-using-percona-xtradb-cluster-2026-11-02">Percona Distribution for MySQL 9.7.2 using Percona XtraDB Cluster (2026-11-02)<a class="headerlink" href="#release-notes-pxc-9.7.2-percona-distribution-for-mysql-972-using-percona-xtradb-cluster-2026-11-02" title="Permanent link">&para;</a></h1>
+</table></section><section class="print-page" id="release-notes-pxc-9.7.2" heading-number="4.3.3"><h1 aria-level="3" id="release-notes-pxc-9.7.2-percona-distribution-for-mysql-972-using-percona-xtradb-cluster-2026-11-02">Percona Distribution for MySQL 9.7.2 using Percona XtraDB Cluster (2026-11-02)<a class="headerlink" href="#release-notes-pxc-9.7.2-percona-distribution-for-mysql-972-using-percona-xtradb-cluster-2026-11-02" title="Permanent link">&para;</a></h1>
 <div class="admonition note">
 <p class="admonition-title">A note on MySQL 9.7.3</p>
 <p>After a thorough review of the updates included in MySQL 9.7.3, Percona has decided not to release a corresponding Percona Server for MySQL 9.7.3. MySQL 9.7.3 is a Critical Security Patch Update (CSPU) — a targeted security release that Oracle can issue between quarterly Critical Patch Updates (CPUs) when needed. The fixes included in this CSPU do not affect Percona Server for MySQL.</p>
@@ -3127,7 +3275,7 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 <td>A tool to manage multi-source replication between multiple Percona XtraDB Cluster clusters.</td>
 </tr>
 </tbody>
-</table></section><section class="print-page" id="release-notes-pxc-9.7.1" heading-number="4.3.3"><h1 aria-level="3" id="release-notes-pxc-9.7.1-percona-distribution-for-mysql-971-using-percona-xtradb-cluster-2026-09-10">Percona Distribution for MySQL 9.7.1 using Percona XtraDB Cluster (2026-09-10)<a class="headerlink" href="#release-notes-pxc-9.7.1-percona-distribution-for-mysql-971-using-percona-xtradb-cluster-2026-09-10" title="Permanent link">&para;</a></h1>
+</table></section><section class="print-page" id="release-notes-pxc-9.7.1" heading-number="4.3.4"><h1 aria-level="3" id="release-notes-pxc-9.7.1-percona-distribution-for-mysql-971-using-percona-xtradb-cluster-2026-09-10">Percona Distribution for MySQL 9.7.1 using Percona XtraDB Cluster (2026-09-10)<a class="headerlink" href="#release-notes-pxc-9.7.1-percona-distribution-for-mysql-971-using-percona-xtradb-cluster-2026-09-10" title="Permanent link">&para;</a></h1>
 <p>Percona Distribution for MySQL is more than just a version of MySQL; it is a comprehensive solution that combines Percona Server for MySQL with additional tools to create a cohesive environment. This distribution is reliable, scalable, and secure, ensuring that all components have been tested to work seamlessly together. You can choose from two download options: one that uses Percona Server for MySQL and another that utilizes Percona XtraDB Cluster. Refer to <a href="#installing">Install Percona Distribution for MySQL</a>.</p>
 <div class="admonition note">
 <p>Percona Distribution for MySQL 9.7.0 using Percona XtraDB Cluster was not released; 9.7.1 is the next build in this series. This release includes enhancements and bug fixes from MySQL 9.7.0 and MySQL 9.7.1.</p>
@@ -3503,8 +3651,8 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>To enable either the <code>pdpxc-9.7.1</code> or <code>pdpxc-9.7.2</code> version repository, use the following command. The example enables the <code>pdpxc-9.7.2</code> repository:</p>
-<div class="language-shell highlight" id="install-pdpxc-__highlight_3"><pre><span></span><code>sudo<span class="w"> </span>percona-release<span class="w"> </span>setup<span class="w"> </span>pdpxc-9.7.2
+<p>To enable the <code>pdpxc-9.7.1</code>, <code>pdpxc-9.7.2</code>, or <code>pdpxc-9.7.4</code> version repository, use the following command. The example enables the <code>pdpxc-9.7.4</code> repository:</p>
+<div class="language-shell highlight" id="install-pdpxc-__highlight_3"><pre><span></span><code>sudo<span class="w"> </span>percona-release<span class="w"> </span>setup<span class="w"> </span>pdpxc-9.7.4
 </code></pre></div>
 </div>
 <h3 aria-level="4" id="install-pdpxc-install-percona-distribution-for-mysql-packages">Install Percona Distribution for MySQL packages<a class="headerlink" href="#install-pdpxc-install-percona-distribution-for-mysql-packages" title="Permanent link">&para;</a></h3>
@@ -3541,8 +3689,8 @@ box-shadow: 0 1px 3px rgba(0,0,0,0.2);
 </code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>To enable either the <code>pdpxc-9.7.1</code> or <code>pdpxc-9.7.2</code> version repository, use the following command. The example enables the <code>pdpxc-9.7.2</code> repository:</p>
-<div class="language-shell highlight" id="install-pdpxc-__highlight_9"><pre><span></span><code>sudo<span class="w"> </span>percona-release<span class="w"> </span>setup<span class="w"> </span>pdpxc-9.7.2
+<p>To enable the <code>pdpxc-9.7.1</code>, <code>pdpxc-9.7.2</code>, or <code>pdpxc-9.7.4</code> version repository, use the following command. The example enables the <code>pdpxc-9.7.4</code> repository:</p>
+<div class="language-shell highlight" id="install-pdpxc-__highlight_9"><pre><span></span><code>sudo<span class="w"> </span>percona-release<span class="w"> </span>setup<span class="w"> </span>pdpxc-9.7.4
 </code></pre></div>
 </div>
 <h3 aria-level="4" id="install-pdpxc-install-percona-distribution-for-mysql-packages_1">Install Percona Distribution for MySQL packages<a class="headerlink" href="#install-pdpxc-install-percona-distribution-for-mysql-packages_1" title="Permanent link">&para;</a></h3>
@@ -5089,6 +5237,7 @@ we will do our very best to be helpful.</p></section><section class="print-page"
 <p>A tightly-coupled cluster is the deployment in which transactions and information is synchronously distributed, consistent and available on all cluster nodes at any time.</p>
 <h2 id="glossary-uptime">Uptime<a class="headerlink" href="#glossary-uptime" title="Permanent link">&para;</a></h2>
 <p>Uptime is the time when the system is continuously available.</p></section></div><style>
+
 
 
 
