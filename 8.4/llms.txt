@@ -73,4 +73,5 @@ Each page below is also available as markdown. For the documentation of all Perc
 - [Percona Distribution for MySQL 8.4.2 using Percona XtraDB Cluster (2024-12-11)](https://docs.percona.com/percona-distribution-for-mysql/8.4/release-notes-pxc-8.4.2.md)
 - [Percona Distribution for MySQL 8.4.0 using Percona XtraDB Cluster (2024-11-14)](https://docs.percona.com/percona-distribution-for-mysql/8.4/release-notes-pxc-8.4.0.md)
 - [Legal Notice](https://docs.percona.com/percona-distribution-for-mysql/8.4/legal-notice.md): You are interacting with an AI-powered chatbot that provides automated responses for general information about our IT services and software. Responses may be inaccurate or incomplete and do not…
+- [Search results](https://docs.percona.com/percona-distribution-for-mysql/8.4/search-results.md)
 
